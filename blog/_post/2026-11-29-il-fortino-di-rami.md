@@ -1,5 +1,6 @@
 ---
 titolo: Il fortino di rami
+data: 2026-11-29
 sommario: Un ramo caduto, un mucchio di foglie bagnate, e due bambini che decidono che quello è un fortino. Io li guardavo dalla porta, con il caffè in mano.
 oggetto: «Questo è il muro del fortino»
 libro: eredita
