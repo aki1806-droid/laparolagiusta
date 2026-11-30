@@ -1,5 +1,6 @@
 ---
 titolo: «Papà, oggi sei rumoroso»
+data: 2026-11-30
 sommario: Non stavo parlando ad alta voce. Mio figlio sentiva un altro rumore, quello che mi portavo dentro dal lavoro. E mia moglie, a volte, mi dice: «Sei ancora in ospedale.»
 oggetto: «Papà, oggi sei rumoroso»
 libro: mappe
