@@ -1,5 +1,6 @@
 ---
 titolo: «Come fai a sapere tutte le cose da fare?»
+data: 2026-12-01
 sommario: Raccontavo a mio figlio di una decisione difficile presa al lavoro. Mi ha interrotto con una domanda a cui non c'era una risposta pronta. Per fortuna.
 oggetto: «Papà, come fai a sapere tutte le cose da fare?»
 libro: volo
