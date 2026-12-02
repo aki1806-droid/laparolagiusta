@@ -1,5 +1,6 @@
 ---
 titolo: Ridere per niente
+data: 2026-12-02
 sommario: Un pomeriggio grigio, un cucchiaio di legno, un barattolo vuoto. Mio figlio è scoppiato a ridere senza nessun motivo. Io ero in piedi, con il telefono in mano.
 oggetto: Rideva perché sì
 libro: eredita

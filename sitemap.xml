@@ -98,9 +98,15 @@
   </url>
   <url>
     <loc>https://laparolagiusta.it/blog/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://laparolagiusta.it/blog/ridere-per-niente.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://laparolagiusta.it/blog/come-fai-a-sapere.html</loc>
