@@ -1,5 +1,6 @@
 ---
 titolo: Diventare qualcosa di nuovo
+data: 2026-12-03
 sommario: Un paziente anziano che non guariva nei tempi dei protocolli. Un giorno mi fermai a parlare con lui, non della malattia ma della sua vita. Mi disse una frase che non ho più dimenticato.
 oggetto: «Forse guarire significa diventare qualcosa di nuovo»
 libro: mappe
