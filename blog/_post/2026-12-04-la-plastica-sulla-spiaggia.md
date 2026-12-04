@@ -1,5 +1,6 @@
 ---
 titolo: La plastica sulla spiaggia
+data: 2026-12-04
 sommario: Raccoglievamo rifiuti sulla sabbia, io e i miei figli. Mio figlio ha guardato il mucchio che avevamo fatto e mi ha fatto una domanda semplice, che mi ha cambiato alcune abitudini.
 oggetto: «Papà, perché le persone buttano via tutta questa plastica?»
 libro: volo
