@@ -1,5 +1,6 @@
 ---
 titolo: Lacrime senza vergogna
+data: 2026-12-05
 sommario: Il piccolo piange come piove: arriva, cade, smette. Il grande, a sette anni, ha già cominciato a girarsi verso il muro. Io ho imparato così bene a non piangere che le lacrime avevano smesso di venire.
 oggetto: Il piccolo piange come piove
 libro: eredita
