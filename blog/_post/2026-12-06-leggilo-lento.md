@@ -1,5 +1,6 @@
 ---
 titolo: «Leggilo lento»
+data: 2026-12-06
 sommario: Mio figlio piccolo mi porta il suo libro preferito, come ogni sera. Ma quella sera non mi chiede «Me lo leggi?». Mi chiede un'altra cosa.
 oggetto: «Leggilo lento, come fai adesso»
 libro: mappe
