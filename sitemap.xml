@@ -98,9 +98,15 @@
   </url>
   <url>
     <loc>https://laparolagiusta.it/blog/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://laparolagiusta.it/blog/lo-spazio-dopo-le-parole.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://laparolagiusta.it/blog/come-stai-davvero.html</loc>
