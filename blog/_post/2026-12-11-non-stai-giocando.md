@@ -1,5 +1,6 @@
 ---
 titolo: «Non stai giocando»
+data: 2026-12-11
 sommario: Mio figlio grande mi ha chiesto di giocare. Ho detto sì, come dico sì a tutti. Dieci minuti dopo è tornato e mi ha detto la verità che io non sapevo dirgli.
 oggetto: «Papà, giochiamo?»
 libro: eredita
