@@ -1,5 +1,6 @@
 ---
 titolo: Il piccione alla fermata
+data: 2026-12-12
 sommario: Aspettavamo l'autobus. Io guardavo l'orologio di continuo. Mio figlio guardava un piccione, e mi ha fatto notare una cosa che avevo dimenticato.
 oggetto: «Guarda come fa attenzione a ogni briciolina»
 libro: mappe
