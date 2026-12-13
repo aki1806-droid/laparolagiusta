@@ -1,5 +1,6 @@
 ---
 titolo: «Papà, perché sei sempre triste?»
+data: 2026-12-13
 sommario: Era un periodo pesante al lavoro, e lo portavo a casa ogni sera. Una sera mio figlio, cinque anni, si è avvicinato al tavolo della cucina e mi ha fatto una domanda sola.
 oggetto: Una domanda al tavolo della cucina
 libro: volo
