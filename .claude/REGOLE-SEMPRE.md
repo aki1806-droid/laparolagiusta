@@ -65,3 +65,17 @@ Heygen 2 (`mcp__Heygen_2__image_to_video`).
   Ogni immagine si controlla prima di animarla.
 - Script e testi di un progetto si committano e si pushano appena creati: il container può essere sostituito.
 - I repository sono pubblici: nessuna chiave o segreto nei file, niente audio o video pesanti nel repository.
+
+## 7. Gemini (API Google): dal 13/12/2026
+
+Achille (13/12): Gemini si aggiunge tra le API. La chiave è un segreto di rete dell'ambiente «Aki 3» per
+`generativelanguage.googleapis.com`: non si chiede, non si cerca nei file, la aggiunge il proxy.
+- **Verificata il 13/12** sull'endpoint compatibile OpenAI (`/v1beta/openai/models`: risposta 200, 70 modelli).
+- Il segreto è salvato con l'intestazione `Authorization` (Bearer), e l'endpoint nativo (`/v1beta/models/...`) risponde 401.
+  Per usare i modelli d'immagine con l'API nativa l'intestazione va cambiata in `x-goog-api-key` nelle impostazioni
+  dell'ambiente (Network secrets).
+- **Immagini**: `gemini-3-pro-image` (Nano Banana Pro), `gemini-3.1-flash-image`, `gemini-3.1-flash-lite-image`,
+  `gemini-2.5-flash-image`. Gemini entra nella domanda sullo strumento per le immagini, accanto alle altre cinque strade.
+- **Clip**: con questa chiave non si vede nessun modello Veo, quindi per ora Gemini non fa clip.
+- Ci sono anche voci TTS Gemini (non si usano: la voce resta eleven_v4) e la musica Lyria 3.
+- Costo: si quota prima della prima immagine; ogni spesa si registra con `preventivo.py registra gemini ...`.
