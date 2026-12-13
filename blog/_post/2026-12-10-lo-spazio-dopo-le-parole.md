@@ -1,5 +1,6 @@
 ---
 titolo: Lo spazio dopo le parole
+data: 2026-12-10
 sommario: Nel sindacato c'era un giovane, lo chiamo Marco, che aveva sempre qualcosa da dire. Idee brillanti, ma per gli altri restava poco spazio. Invece di zittirlo, ho provato un'altra strada.
 oggetto: Invece di zittirlo
 libro: volo

@@ -1,5 +1,6 @@
 ---
 titolo: «Come stai davvero?»
+data: 2026-12-09
 sommario: Durante il lockdown un'infermiera di terapia intensiva mi chiamò per una questione di diritti. Le sue domande erano tutte giuste. Ma la sua voce diceva un'altra cosa.
 oggetto: «Non dal punto di vista contrattuale»
 libro: mappe

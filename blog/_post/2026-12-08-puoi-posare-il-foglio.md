@@ -1,5 +1,6 @@
 ---
 titolo: «Puoi posare il foglio»
+data: 2026-12-08
 sommario: Avevamo vinto la trattativa. L'accordo era firmato, i colleghi festeggiavano. Io rileggevo il documento per la quarta volta, cercando la trappola.
 oggetto: «Achille, abbiamo vinto»
 libro: eredita

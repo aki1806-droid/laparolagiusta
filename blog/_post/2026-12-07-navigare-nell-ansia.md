@@ -1,5 +1,6 @@
 ---
 titolo: «Prima navighi nella tua ansia»
+data: 2026-12-07
 sommario: Poco dopo la nascita del mio secondo figlio avevo sbagliato una valutazione importante. Mi sentivo un fallimento. Mia moglie mi ha preso le mani e mi ha detto una frase sola.
 oggetto: «Tu fai sempre così»
 libro: volo
