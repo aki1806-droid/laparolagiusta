@@ -1,5 +1,6 @@
 ---
 titolo: Il corpo che grida
+data: 2026-12-14
 sommario: Mio figlio, tre anni, vede per la prima volta da vicino un pastore tedesco. Non dice «ho paura». Il suo corpo lo dice tutto, in un secondo. Dopo, mi sono fatto una domanda.
 oggetto: Non ha detto «ho paura»
 libro: eredita
