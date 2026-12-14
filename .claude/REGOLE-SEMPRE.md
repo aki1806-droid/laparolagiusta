@@ -48,7 +48,8 @@ Heygen 2 (`mcp__Heygen_2__image_to_video`).
   ognuno su **tutti** i connettori, con costi nella valuta di ogni piattaforma e percentuale di saldo, poi una
   raccomandazione. Mai sotto la qualità 2. Ogni funzione nuova si quota prima di spendere.
 - **Al termine di ogni lavoro** si dice quanto si è speso per connettore e il saldo riletto di **ogni** connettore:
-  Higgsfield, HeyGen 1 connettore, HeyGen 1 chiave API, Heygen 2, ElevenLabs, anche quelli non usati.
+  Higgsfield connettore, Higgsfield API, HeyGen 1 connettore, HeyGen 1 chiave API, Heygen 2, ElevenLabs, anche quelli non usati.
+  Higgsfield API: `hf_api_saldo.py` verifica la chiave; il saldo in dollari si legge solo su console.higgsfield.ai.
 - Regola completa: `PREVENTIVO.md`.
 
 ## 5. AOUP e social

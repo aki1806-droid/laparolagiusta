@@ -19,6 +19,8 @@ sempre, non un passaggio facoltativo. Senza la scelta di Achille non si genera n
 1. **Si leggono i saldi veri** di tutti i portafogli, non quelli dell'ultima volta:
    Higgsfield (`balance`), HeyGen account 1 connettore (`get_current_user`), HeyGen chiave API
    (`heygen_api.py utente`), Heygen 2 (`mcp__Heygen_2__get_current_user`), ElevenLabs (`account_get_usage`).
+   Higgsfield API: `python3 progetti/strumenti/hf_api_saldo.py` (repo Prove) verifica la chiave; il saldo in dollari
+   l'API non lo dà (nessun endpoint, verificato il 14/12), si legge su console.higgsfield.ai e lo si dice.
    I nuovi saldi vanno in `progetti/strumenti/listino.json` → `saldi_ultimi`.
 2. **Si contano le unità del contenuto**: immagini, clip da 5 s, minuti di voce, minuti di avatar, e quante clip sono
    «di copertina» (di regola un terzo: apertura, chiusura, momenti chiave).
@@ -81,5 +83,5 @@ domande fisse. Per contenuti in più formati (reel e video lungo) una tabella pe
 - A fine progetto si dice ad Achille quanto è costato davvero rispetto al preventivo scelto.
 - **Al termine di ogni lavoro, sempre** (Achille, 13/12/2026: «al termine mi dirai sempre quanto ho speso e il saldo di
   ogni connettore»): si chiude il messaggio con quanto si è speso, connettore per connettore, e il saldo appena riletto
-  di **ogni** connettore (Higgsfield, HeyGen 1 connettore, HeyGen 1 chiave API, Heygen 2, ElevenLabs), anche di quelli
+  di **ogni** connettore (Higgsfield connettore, Higgsfield API, HeyGen 1 connettore, HeyGen 1 chiave API, Heygen 2, ElevenLabs), anche di quelli
   non usati.
