@@ -1,5 +1,6 @@
 ---
 titolo: «Ieri non c'era»
+data: 2026-12-15
 sommario: Una mattina di marzo ho trovato mio figlio piccolo seduto in giardino, immobile, lo sguardo fisso su un punto del terreno. Mi sono avvicinato in punta di piedi per vedere che cosa guardava.
 oggetto: «È nato ieri»
 libro: mappe

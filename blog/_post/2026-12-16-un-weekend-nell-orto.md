@@ -1,5 +1,6 @@
 ---
 titolo: Un fine settimana nell'orto
+data: 2026-12-16
 sommario: Dovevo prendere una decisione che avrebbe toccato la vita di migliaia di lavoratori. Avevo i dati, i pareri, tutto. Ed ero bloccato. Allora ho fatto una cosa insolita.
 oggetto: Solo io, l'orto e il silenzio
 libro: volo

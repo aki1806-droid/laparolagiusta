@@ -1,5 +1,6 @@
 ---
 titolo: Lo sguardo che sapeva
+data: 2026-12-17
 sommario: Nei primi tempi, quando tornavo a casa dopo un turno lungo, mia moglie mi guardava un attimo, di lato. E sapeva. Non mi chiedeva «com'è andata?». Faceva un'altra cosa.
 oggetto: Non mi chiedeva «com'è andata?»
 libro: eredita
