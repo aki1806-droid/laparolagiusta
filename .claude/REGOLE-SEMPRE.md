@@ -80,3 +80,9 @@ Achille (13/12): Gemini si aggiunge tra le API. La chiave è un segreto di rete 
 - **Clip**: con questa chiave non si vede nessun modello Veo, quindi per ora Gemini non fa clip.
 - Ci sono anche voci TTS Gemini (non si usano: la voce resta eleven_v4) e la musica Lyria 3.
 - Costo: si quota prima della prima immagine; ogni spesa si registra con `preventivo.py registra gemini ...`.
+
+## 8. Clip: mai avanti e indietro (18/12/2026)
+
+Nel montaggio le clip non vanno mai a ping-pong (avanti e poi al contrario): è fastidioso. Se la scena è più lunga della
+clip: solo in avanti (fino a 1,5× più lenta), poi fermo sull'ultimo fotogramma con uno zoom lentissimo, o un'altra clip.
+Il contrario solo quando è un effetto voluto e utile al racconto, dicendolo ad Achille.
