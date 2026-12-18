@@ -1,5 +1,6 @@
 ---
 titolo: «Ci siamo di più noi»
+data: 2026-12-18
 sommario: Una sera di dicembre, a cena, ho proposto di spegnere il WiFi. Mia moglie mi ha guardato come se avessi dichiarato l'indipendenza dal secolo. Mio figlio, prima di dormire, mi ha detto una cosa che non dimentico.
 oggetto: «Possiamo spegnerlo anche domani?»
 libro: mappe
