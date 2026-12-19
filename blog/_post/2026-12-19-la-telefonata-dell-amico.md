@@ -1,5 +1,6 @@
 ---
 titolo: La telefonata di un amico
+data: 2026-12-19
 sommario: Un caro amico mi ha chiamato nel mezzo di una giornata frenetica. Scoppiava di entusiasmo: aveva ottenuto il lavoro per cui aveva lottato tanto. Avevo due modi di rispondere.
 oggetto: Nel mezzo di una giornata frenetica
 libro: volo
