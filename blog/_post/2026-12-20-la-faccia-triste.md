@@ -1,5 +1,6 @@
 ---
 titolo: «Perché quel signore ha una faccia triste?»
+data: 2026-12-20
 sommario: In fila alla cassa del supermercato, mio figlio ha fatto ad alta voce la domanda che nessun adulto fa. Io mi sono vergognato. Il signore davanti a noi, invece, ha sorriso.
 oggetto: Una domanda ad alta voce, alla cassa
 libro: eredita
