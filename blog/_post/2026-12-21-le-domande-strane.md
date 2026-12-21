@@ -1,5 +1,6 @@
 ---
 titolo: Le domande strane
+data: 2026-12-21
 sommario: Una sera, in giardino, guardavamo le stelle. Il piccolo dormiva in braccio a mia moglie. Il grande mi ha chiesto se sapevo qual è la cosa più bella delle domande strane.
 oggetto: «Le risposte diventano vecchie. Le domande no.»
 libro: mappe
