@@ -1,9 +1,10 @@
 ---
 titolo: Il sabato al parco
+data: 2026-12-22
 sommario: Avevo programmato un sabato produttivo nei minimi dettagli: giardino, pulizie, lista delle cose da fare. Poi mi sono svegliato e ho visto le facce dei miei figli.
 oggetto: Avevo una lista
 libro: volo
-prompt: Museum-style still life photograph, a handwritten to-do list on a notepad crumpled and set aside on a kitchen table, a pair of small children's sneakers and a red ball by the door, a park visible through the window , soft warm window light from the left, cream wall behind, muted palette of navy blue, cream and gold, shallow depth of field, quiet contemplative mood, fine art editorial photography, no people, no text
+prompt: Museum-style still life photograph, a crumpled sheet of blank notepaper set aside on a kitchen table, a pair of small children's sneakers and a red ball by the door, a park visible through the window , soft warm window light from the left, cream wall behind, muted palette of navy blue, cream and gold, shallow depth of field, quiet contemplative mood, fine art editorial photography, no people, no text
 ---
 Mi ricordo un sabato che avevo programmato nei minimi dettagli. Una giornata produttiva: i lavori in giardino, le pulizie di casa. Avevo tutto in fila.
 
