@@ -1,5 +1,6 @@
 ---
 titolo: «Papà, prendimi»
+data: 2026-12-23
 sommario: Al parco, mio figlio di quattro anni si è arrampicato in cima allo scivolo, mi ha guardato e si è lanciato. Senza aspettare la mia risposta. Senza guardare in basso.
 oggetto: Non ha nemmeno guardato in basso
 libro: eredita
