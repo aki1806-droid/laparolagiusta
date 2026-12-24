@@ -1,5 +1,6 @@
 ---
 titolo: La bacchetta invisibile
+data: 2026-12-24
 sommario: Le cene della domenica, con la famiglia allargata a casa nostra, erano piene di tensioni sotterranee. Mia madre le dirigeva come un direttore d'orchestra. Solo che nessuno se ne accorgeva.
 oggetto: Le cene della domenica
 libro: mappe
