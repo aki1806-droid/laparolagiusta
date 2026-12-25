@@ -1,5 +1,6 @@
 ---
 titolo: La casa aperta
+data: 2026-12-25
 sommario: Non eravamo ricchi. Ma durante le feste la nostra casa era sempre aperta ai vicini che avevano meno di noi. E una volta mio padre tornò indietro dal negoziante per una ragione che non ho mai dimenticato.
 oggetto: Mio padre tornò indietro
 libro: volo
