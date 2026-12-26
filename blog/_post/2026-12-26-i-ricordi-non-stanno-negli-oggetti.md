@@ -1,5 +1,6 @@
 ---
 titolo: «I ricordi non stanno negli oggetti»
+data: 2026-12-26
 sommario: Mia moglie ha regalato la macchina da cucire di sua madre a una vicina che ne aveva bisogno. Gliel'ho fatto notare, con una punta di rimprovero. Mi ha risposto con sei parole e due gesti.
 oggetto: Sei parole e due gesti
 libro: eredita
