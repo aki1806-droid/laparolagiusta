@@ -1,5 +1,6 @@
 ---
 titolo: «Non ho una ricetta pronta»
+data: 2026-12-27
 sommario: Un'infermiera è venuta da me con un conflitto in reparto e voleva una soluzione subito. Avevo pronte quelle di sempre. Invece le ho detto una cosa che un sindacalista non dice quasi mai.
 oggetto: Le ho detto che non lo sapevo
 libro: mappe
