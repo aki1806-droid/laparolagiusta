@@ -5,6 +5,13 @@
   <description>Una pagina al giorno di Achille Pagliaro sulla comunicazione.</description>
   <language>it</language>
   <item>
+    <title>Esserci</title>
+    <link>https://laparolagiusta.it/blog/esserci.html</link>
+    <guid>https://laparolagiusta.it/blog/esserci.html</guid>
+    <pubDate>Mon, 28 Dec 2026 06:00:00 GMT</pubDate>
+    <description>Il giorno della diagnosi di mio suocero, mia moglie mi crollò tra le braccia. Nei mesi dopo, spesso le parole non bastavano. Alla fine lui mi chiamò accanto al letto per dirmi una cosa.</description>
+  </item>
+  <item>
     <title>«Non ho una ricetta pronta»</title>
     <link>https://laparolagiusta.it/blog/non-ho-una-ricetta-pronta.html</link>
     <guid>https://laparolagiusta.it/blog/non-ho-una-ricetta-pronta.html</guid>
@@ -206,12 +213,5 @@
     <guid>https://laparolagiusta.it/blog/il-fortino-di-rami.html</guid>
     <pubDate>Sun, 29 Nov 2026 06:00:00 GMT</pubDate>
     <description>Un ramo caduto, un mucchio di foglie bagnate, e due bambini che decidono che quello è un fortino. Io li guardavo dalla porta, con il caffè in mano.</description>
-  </item>
-  <item>
-    <title>La serata del caos</title>
-    <link>https://laparolagiusta.it/blog/la-serata-del-caos.html</link>
-    <guid>https://laparolagiusta.it/blog/la-serata-del-caos.html</guid>
-    <pubDate>Sat, 28 Nov 2026 06:00:00 GMT</pubDate>
-    <description>I bambini irrequieti, la cena bruciata, io sull'orlo dei nervi. Invece di rimettere ordine, ho dichiarato aperta la «Serata del caos».</description>
   </item>
 </channel></rss>
