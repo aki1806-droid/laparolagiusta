@@ -1,5 +1,6 @@
 ---
 titolo: «Ti voglio bene, papà»
+data: 2026-12-29
 sommario: Avevo alzato la voce per una sciocchezza e me ne ero già pentito. In quel momento mio figlio mi ha guardato e mi ha detto quattro parole. Senza condizioni.
 oggetto: Senza clausole in piccolo
 libro: eredita
