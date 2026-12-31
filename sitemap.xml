@@ -98,9 +98,15 @@
   </url>
   <url>
     <loc>https://laparolagiusta.it/blog/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://laparolagiusta.it/blog/la-lettera-da-non-spedire.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://laparolagiusta.it/blog/otto-ore.html</loc>

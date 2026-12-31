@@ -1,5 +1,6 @@
 ---
 titolo: La lettera da non spedire
+data: 2026-12-31
 sommario: C'è stato un periodo in cui il risentimento verso un ex collega mi consumava. Ripetevo il torto nella testa, giorno dopo giorno. Poi ho scritto una lettera. Non per mandarla.
 oggetto: Una lettera, prima dell'anno nuovo
 libro: volo
