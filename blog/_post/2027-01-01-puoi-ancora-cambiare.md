@@ -1,5 +1,6 @@
 ---
 titolo: «Papà, puoi ancora cambiare?»
+data: 2027-01-01
 sommario: Stavamo passeggiando senza meta. Il grande si è fermato, si è girato verso di me con la sua aria seria, e mi ha fatto una domanda che mi ha fermato più delle gambe.
 oggetto: «Puoi ancora cambiare quello che vuoi fare da grande?»
 libro: eredita
