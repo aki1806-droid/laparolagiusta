@@ -1,5 +1,6 @@
 ---
 titolo: Mattina o sera?
+data: 2027-01-02
 sommario: Una domenica mattina, dopo una settimana di turni misti, ero seduto in cucina con il caffè in mano. L'orologio diceva le dieci. Il mio corpo non sapeva più se fosse mattina o sera.
 oggetto: Turista nella propria vita
 libro: mappe
